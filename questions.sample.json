@@ -1,0 +1,170 @@
+[
+  {
+    "id": "q093",
+    "category": "History",
+    "difficulty": "easy",
+    "question": "Which beverage brand headlined Onchain Summer 2023?",
+    "options": [
+      "Coca-Cola",
+      "Pepsi",
+      "Red Bull",
+      "Monster"
+    ],
+    "answer": 0,
+    "explanation": "Coca-Cola and Atari were among the big names tied to the first Onchain Summer."
+  },
+  {
+    "id": "q029",
+    "category": "Ecosystem",
+    "difficulty": "easy",
+    "question": "cbBTC is Coinbase's wrapped version of which asset?",
+    "options": [
+      "Bitcoin",
+      "Ether",
+      "Solana",
+      "USDC"
+    ],
+    "answer": 0,
+    "explanation": "cbBTC is backed 1 to 1 by Bitcoin held by Coinbase."
+  },
+  {
+    "id": "q132",
+    "category": "Builders",
+    "difficulty": "easy",
+    "question": "Which kit gives React components for building onchain apps on Base?",
+    "options": [
+      "OnchainKit",
+      "MiniKit",
+      "AgentKit",
+      "BaseKit"
+    ],
+    "answer": 0,
+    "explanation": "OnchainKit provides ready to use full stack components."
+  },
+  {
+    "id": "q160",
+    "category": "Tech",
+    "difficulty": "easy",
+    "question": "Which kind of token does the ERC-20 standard define?",
+    "options": [
+      "Fungible tokens",
+      "Unique NFTs",
+      "Account names",
+      "Smart wallets"
+    ],
+    "answer": 0,
+    "explanation": "ERC-20 is the standard for interchangeable tokens like USDC."
+  },
+  {
+    "id": "q014",
+    "category": "Tech",
+    "difficulty": "medium",
+    "question": "Azul in May 2026 was Base's first what?",
+    "options": [
+      "Independent network upgrade",
+      "Native token",
+      "Cross chain bridge",
+      "Wallet app"
+    ],
+    "answer": 0,
+    "explanation": "Azul was Base's first standalone upgrade since leaving Optimism's Superchain."
+  },
+  {
+    "id": "q020",
+    "category": "Tech",
+    "difficulty": "medium",
+    "question": "Which came first, Azul or Beryl?",
+    "options": [
+      "Azul",
+      "Beryl",
+      "They launched together",
+      "Neither shipped in 2026"
+    ],
+    "answer": 0,
+    "explanation": "Azul activated in May 2026 and Beryl followed about four weeks later."
+  },
+  {
+    "id": "q136",
+    "category": "Ecosystem",
+    "difficulty": "medium",
+    "question": "Which agent token posted over $6 billion in monthly Uniswap volume on Base in January 2025?",
+    "options": [
+      "VIRTUAL",
+      "BRETT",
+      "DEGEN",
+      "TOSHI"
+    ],
+    "answer": 0,
+    "explanation": "Virtual Protocol's VIRTUAL was a top Base token that month."
+  },
+  {
+    "id": "q027",
+    "category": "Ecosystem",
+    "difficulty": "medium",
+    "question": "Which tokenomics model does Aerodrome use?",
+    "options": [
+      "ve(3,3)",
+      "Rebase staking",
+      "Bonding curves",
+      "Burn and mint"
+    ],
+    "answer": 0,
+    "explanation": "Aerodrome uses the vote escrow ve(3,3) design from Andre Cronje's Solidly."
+  },
+  {
+    "id": "q087",
+    "category": "Builders",
+    "difficulty": "hard",
+    "question": "Which ERC standard is used to append a Builder Code to transactions?",
+    "options": [
+      "ERC-8021",
+      "ERC-20",
+      "ERC-4337",
+      "ERC-1155"
+    ],
+    "answer": 0,
+    "explanation": "Builder Codes attach as an ERC-8021 suffix on transaction calldata."
+  },
+  {
+    "id": "q126",
+    "category": "History",
+    "difficulty": "hard",
+    "question": "How did Jesse Pollak describe the first quarter of 2026?",
+    "options": [
+      "A punch in the face",
+      "A golden age",
+      "A quiet season",
+      "A victory lap"
+    ],
+    "answer": 0,
+    "explanation": "He said Q1 2026 was a punch in the face after the social strategy fell short."
+  },
+  {
+    "id": "q021",
+    "category": "Tech",
+    "difficulty": "hard",
+    "question": "Beryl also integrated which new client version, cutting node storage use?",
+    "options": [
+      "Reth V2",
+      "Geth 2.0",
+      "Erigon 3",
+      "Nethermind 2"
+    ],
+    "answer": 0,
+    "explanation": "Beryl brought in Reth V2, which Base says reduces node storage overhead."
+  },
+  {
+    "id": "q190",
+    "category": "Ecosystem",
+    "difficulty": "hard",
+    "question": "How much creator earnings had the Base App paid out by BaseCamp 2025?",
+    "options": [
+      "Over $500,000",
+      "About $5,000",
+      "About $50,000",
+      "Over $50 million"
+    ],
+    "answer": 0,
+    "explanation": "Pollak said more than 50% of posting users earned something."
+  }
+]
